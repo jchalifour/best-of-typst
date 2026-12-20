@@ -2063,7 +2063,7 @@ projects:
 
   - name: InkyCap
     codeberg_id: InkyCap/app
-    category: misc
+    category: writing--visual
     # NOTE: This license was manually recorded on 2026-06-26.
     license: LiLiQ-P-1.1
     labels: [app]
